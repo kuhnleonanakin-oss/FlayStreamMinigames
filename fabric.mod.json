@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "flaystream",
+  "version": "${version}",
+  "name": "Flay_w Stream Minigames",
+  "description": "Client-side Twitch giveaway minigames. Viewers type !join in Twitch chat and compete as little Minecraft characters in visual minigame simulations. Never touches server gameplay.",
+  "authors": ["Flay_w"],
+  "license": "MIT",
+  "icon": "assets/flaystream/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.flay.streamgames.FlayStreamClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

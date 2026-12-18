@@ -1,0 +1,3 @@
+Put the streamer skin here as  streamer.png  (standard 64x64 Minecraft skin).
+It is used for the Hide and Seek seeker and the Hunt hunter (name set in the game settings, default Flay_W).
+If the file is missing, the mod loads the public Mojang skin of that name.
